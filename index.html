@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en" class="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BAZDON | Systematic Printing & Branding</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet" />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#2563eb",
+              "background-light": "#f8fafc",
+              "background-dark": "#0f172a",
+            },
+            fontFamily: {
+              display: ["Outfit", "sans-serif"],
+              sans: ["Inter", "sans-serif"],
+              "instrument-serif": ["Instrument Serif", "serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.75rem",
+              'xl': '1.5rem',
+            },
+            keyframes: {
+              fadeSlideIn: {
+                from: { opacity: '0', transform: 'translateY(20px)' },
+                to: { opacity: '1', transform: 'translateY(0)' }
+              }
+            },
+            animation: {
+              'fade-slide-in-1': 'fadeSlideIn 0.8s ease-out both 0.2s',
+              'fade-slide-in-2': 'fadeSlideIn 0.8s ease-out both 0.4s',
+              'fade-slide-in-3': 'fadeSlideIn 0.8s ease-out both 0.6s',
+              'fade-slide-in-4': 'fadeSlideIn 0.8s ease-out both 0.8s'
+            }
+          },
+        },
+      };
+    </script>
+    <style>
+      :root {
+        --bg-0: #09090b;
+        --bg-100: #18181b;
+        --bg-200: #27272a;
+        --bg-300: #3f3f46;
+        --text-100: #fafafa;
+        --text-200: #e4e4e7;
+        --text-300: #a1a1aa;
+        --text-400: #71717a;
+        --radius: 0.5rem;
+      }
+      .glass-card {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+      .dark .glass-card {
+        background: rgba(30, 41, 59, 0.7);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+      }
+      .hero-gradient {
+        background: radial-gradient(circle at top center, rgba(37, 99, 235, 0.08) 0%, transparent 70%);
+      }
+      .perspective-1000 {
+        perspective: 1000px;
+      }
+      @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+      }
+      .animate-float {
+        animation: float 3s ease-in-out infinite;
+      }
+      .noise-bg {
+        background-image: url("https://www.transparenttextures.com/patterns/cubes.png");
+        opacity: 0.03;
+      }
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "react": "https://esm.sh/react@19.0.0",
+        "react/": "https://esm.sh/react@19.0.0/",
+        "react-dom": "https://esm.sh/react-dom@19.0.0",
+        "react-dom/": "https://esm.sh/react-dom@19.0.0/",
+        "react-dom/client": "https://esm.sh/react-dom@19.0.0/client",
+        "@google/genai": "https://esm.sh/@google/genai@1.36.0",
+        "framer-motion": "https://esm.sh/framer-motion@11.11.11?external=react,react-dom",
+        "lucide-react": "https://esm.sh/lucide-react@0.454.0?external=react"
+      }
+    }
+    </script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased transition-colors duration-300">
+    <div class="fixed inset-0 noise-bg pointer-events-none z-[100]"></div>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

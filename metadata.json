@@ -1,0 +1,7 @@
+{
+  "name": "BAZDON Productions - Systematic Branding",
+  "description": "A premium branding and printing service platform featuring a systematic dashboard, real-time service tracking, and an AI-powered Brand Scout.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
